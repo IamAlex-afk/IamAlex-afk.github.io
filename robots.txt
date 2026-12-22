@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iamalex-afk.github.io/kids-ai-test/sitemap.xml
+Sitemap: https://iamalex-afk.github.io/human-os-patch-33-protocols/sitemap.xml
